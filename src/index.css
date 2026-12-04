@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Lilita One", cursive;
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #FFF9EE;
+  --color-cream-dark: #F7EBCE;
+  --color-ink: #4A2C1D;
+  --color-ink-soft: #704934;
+  --color-sunny: #FBBF24;
+  --color-sunny-dark: #D97706;
+  --color-tangerine: #F97316;
+  --color-leaf: #22C55E;
+  --color-leaf-dark: #15803D;
+  --color-cobalt: #2563EB;
+  --color-cobalt-dark: #1D4ED8;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: #FFF9EE;
+    color: #4A2C1D;
+    font-size: 18px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.015em;
+  }
+}
+
+.storybook-card {
+  background-color: #FFFDF7;
+  border: 3px solid #4A2C1D;
+  box-shadow: 0 5px 0 #4A2C1D;
+}
+
+.storybook-card-sm {
+  background-color: #FFFDF7;
+  border: 2.5px solid #4A2C1D;
+  box-shadow: 0 3px 0 #4A2C1D;
+}
+
+.storybook-btn {
+  border: 3px solid #4A2C1D;
+  box-shadow: 0 4px 0 #4A2C1D;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 120ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 150ms ease;
+}
+
+.storybook-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #4A2C1D;
+}
+
+.storybook-btn:focus-visible {
+  outline: 3px solid #2563EB;
+  outline-offset: 2px;
+}
+
+.mode-tk-text {
+  font-size: 22px;
+  line-height: 1.45;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}

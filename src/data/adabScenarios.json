@@ -1,0 +1,606 @@
+{
+  "meta": {
+    "description": "Daftar seluruh situasi adab BelajarSeru dalam 1 file JSON agar mudah diedit dan ditambah. Gunakan token {child}, {ayah}, {ibu}, dan {tempat_ibadah} untuk penyesuaian otomatis.",
+    "version": 3
+  },
+  "scenarios": [
+    {
+      "id": "salam_rumah",
+      "title": "Salam Saat Masuk Rumah",
+      "location": "Rumah",
+      "locationKey": "rumah",
+      "adabPrinciple": "5 Kata Ajaib: Salam & Hormati Orang Tua",
+      "npcId": "ibu",
+      "parentGuide": "ibu",
+      "requiresReligion": false,
+      "situationText": "{child} baru sampai di depan pintu rumah. Di dalam rumah ada {ibu} yang sedang menunggu. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "salam_baik",
+          "icon": "greet",
+          "label": "Ketuk pintu & ucap salam ramah ke {ibu}",
+          "shortSpeech": "Ketuk pintu lalu ucapkan salam dengan senyum kepada {ibu}.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Selamat datang, {child}! Wah, hati {ibu} senang sekali mendengar salammu yang sopan dan ramah!",
+          "empathyQuestion": "Kalau kamu jadi {ibu}, pasti merasa senang dan tenang ya saat disapa dengan hangat?",
+          "empathyExplanation": "Mengucap salam saat masuk rumah membuat penghuni rumah merasa disapa, dihormati, dan disayangi. Pohon Kebaikanmu siap tumbuh!"
+        },
+        {
+          "id": "langsung_masuk",
+          "icon": "rush",
+          "label": "Langsung lari masuk tanpa menyapa",
+          "shortSpeech": "Langsung lari masuk ke rumah tanpa menyapa.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Eh, {child}! {ibu} kaget lho tiba-tiba ada yang berlari masuk tanpa suara.",
+          "empathyQuestion": "Kalau kamu jadi {ibu} yang sedang santai lalu tiba-tiba ada yang lari masuk tanpa salam, apa rasanya?",
+          "empathyExplanation": "Pasti terasa kaget ya. Dengan mengetuk pintu dan mengucap salam, {ibu} tahu kamu datang dengan aman. Yuk coba lagi!"
+        },
+        {
+          "id": "teriak_luar",
+          "icon": "shout",
+          "label": "Berteriak keras dari luar pintu",
+          "shortSpeech": "Berteriak keras dari luar pintu.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Aduh, suaranya kencang sekali, {child}. Telinga {ibu} jadi sedikit terkejut.",
+          "empathyQuestion": "Kalau kamu jadi {ibu} dan mendengar teriakan keras di pintu, bagaimana perasaanmu?",
+          "empathyExplanation": "Suara terlalu keras membuat orang di rumah kaget dan kurang nyaman. Yuk ketuk pintu perlahan dan ucapkan salam ramah!"
+        }
+      ]
+    },
+    {
+      "id": "pinjam_bola",
+      "title": "Minta Izin Meminjam Bola Raka",
+      "location": "Taman Desa",
+      "locationKey": "taman",
+      "adabPrinciple": "5 Kata Ajaib: Tolong & Izin Meminjam",
+      "npcId": "raka",
+      "parentGuide": "ayah",
+      "requiresReligion": false,
+      "situationText": "Di taman, Raka sedang menaruh bola kesayangannya di dekat rumput. {child} ingin ikut menendang bola itu. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "izin_ramah",
+          "icon": "ask_polite",
+          "label": "Minta izin: \"Raka, bolehkah aku pinjam bolamu?\"",
+          "shortSpeech": "Minta izin ramah kepada Raka: Raka, bolehkah aku pinjam bolamu?",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Tentu boleh, {child}! Terima kasih sudah minta izin dengan sopan. Ayo kita main bola bersama-sama!",
+          "empathyQuestion": "Kalau kamu jadi Raka dan temanmu minta izin dengan ramah, rasanya pasti senang berbagi kan?",
+          "empathyExplanation": "{ayah} bangga sekali! Meminta izin sebelum meminjam membuat teman merasa dihargai dan tenang. Pohon Kebaikanmu siap tumbuh!"
+        },
+        {
+          "id": "ambil_diam",
+          "icon": "grab",
+          "label": "Langsung ambil bola tanpa bilang Raka",
+          "shortSpeech": "Langsung mengambil bola tanpa bilang ke Raka.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Lho, bolaku ke mana ya? Yah, aku bingung dan sedih kalau bolaku diambil tanpa bilang dulu...",
+          "empathyQuestion": "Kalau kamu jadi Raka dan mainan kesayanganmu hilang diambil tanpa izin, apa rasanya?",
+          "empathyExplanation": "Pasti sedih dan bingung ya. Meminta izin dulu membuat teman percaya pada kita. Yuk coba pilih lagi!"
+        },
+        {
+          "id": "rebut_bola",
+          "icon": "pull",
+          "label": "Menarik bola dengan cepat dari dekat Raka",
+          "shortSpeech": "Menarik bola dengan cepat dari dekat Raka.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Waduh! Aku kaget, {child}. Kalau ditarik begitu kita malah tidak jadi main bareng dengan senang.",
+          "empathyQuestion": "Kalau kamu jadi Raka lalu bolamu ditarik tiba-tiba, bagaimana rasanya?",
+          "empathyExplanation": "Merebut mainan bisa membuat teman kaget atau sedih. Kalau kita minta izin dengan ramah, teman pasti senang berbagi. Yuk coba lagi!"
+        }
+      ]
+    },
+    {
+      "id": "antre_pasar",
+      "title": "Antre Tertib di Warung Pasar",
+      "location": "Pasar Desa",
+      "locationKey": "pasar",
+      "adabPrinciple": "Antre & Kata Ajaib \"Tolong\" - \"Terima Kasih\"",
+      "npcId": "bu_warung",
+      "parentGuide": "ibu",
+      "requiresReligion": false,
+      "situationText": "Di warung Bu Warung sedang ada dua pembeli yang berdiri lebih dulu. {child} ingin membeli buah pisang segar. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "antre_sabar",
+          "icon": "queue_wait",
+          "label": "Berdiri antre di belakang, lalu bilang \"Tolong\" & \"Terima kasih\"",
+          "shortSpeech": "Berdiri antre dengan sabar di belakang, lalu ucapkan tolong dan terima kasih ke Bu Warung.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Wah, {child} hebat sekali mau antre dengan tertib! Ini pisangnya ya, terima kasih sudah sopan!",
+          "empathyQuestion": "Kalau kamu jadi pembeli yang datang duluan, rasanya pasti nyaman saat semua mau antre kan?",
+          "empathyExplanation": "{ibu} senang sekali! Antre membuat pasar rapi dan semua orang dilayani dengan adil. Kata tolong dan terima kasih juga bikin penjual bahagia!"
+        },
+        {
+          "id": "serobot_depan",
+          "icon": "queue_cut",
+          "label": "Menyerobot langsung ke paling depan",
+          "shortSpeech": "Menyerobot langsung ke barisan paling depan.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Eh, pelan-pelan ya {child}. Pembeli di depan sudah menunggu lebih dulu lho.",
+          "empathyQuestion": "Kalau kamu jadi pembeli yang sudah lama menunggu lalu diserobot, apa rasanya?",
+          "empathyExplanation": "Pasti terasa kesal dan tidak adil ya. Berdiri antre sesuai giliran membuat semua orang nyaman. Yuk coba lagi!"
+        },
+        {
+          "id": "dorong_antrean",
+          "icon": "rush",
+          "label": "Mendorong agar cepat dilayani",
+          "shortSpeech": "Mendorong orang di depan agar cepat dilayani.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Aduh hati-hati, {child}, nanti buah di keranjang bisa jatuh dan teman di depan kesakitan.",
+          "empathyQuestion": "Kalau kamu jadi orang yang didorong saat sedang antre, apa yang kamu rasakan?",
+          "empathyExplanation": "Didorong bisa membuat orang kaget atau jatuh. Menunggu giliran dengan tenang jauh lebih aman. Yuk coba pilih lagi!"
+        }
+      ]
+    },
+    {
+      "id": "berbagi_bekal",
+      "title": "Berbagi Bekal dengan Sari",
+      "location": "Sekolah SD",
+      "locationKey": "sekolah",
+      "adabPrinciple": "Berbagi & Peduli Teman",
+      "npcId": "sari",
+      "parentGuide": "ibu",
+      "requiresReligion": false,
+      "situationText": "Waktu istirahat di Sekolah SD Desa Ceria, Sari lupa membawa kotak bekalnya dan terlihat lapar. {child} membawa dua potong roti isi. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "bagi_roti",
+          "icon": "share_food",
+          "label": "Membagi sepotong roti: \"Sari, ayo makan bersama!\"",
+          "shortSpeech": "Membagi sepotong roti kepada Sari dan mengajak makan bersama.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Terima kasih banyak, {child}! Kamu baik sekali mau berbagi roti denganku. Sekarang perutku kenyang lagi!",
+          "empathyQuestion": "Kalau kamu jadi Sari yang sedang lapar lalu ditawari roti oleh teman, apa rasanya?",
+          "empathyExplanation": "Pasti terasa hangat dan sangat bersyukur ya! Berbagi tidak membuat kita kekurangan, justru menambah sahabat. Pohon Kebaikanmu siap tumbuh!"
+        },
+        {
+          "id": "makan_sendiri",
+          "icon": "hide_food",
+          "label": "Menyembunyikan semua roti dan makan sendiri",
+          "shortSpeech": "Menyembunyikan roti dan memakannya sendiri.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Mmm... perutku masih bunyi nih, aku tunggu sampai pulang sekolah saja deh...",
+          "empathyQuestion": "Kalau kamu jadi Sari yang lupa membawa bekal dan melihat teman punya dua roti, apa rasanya?",
+          "empathyExplanation": "Sari pasti merasa sedih dan lapar. Kita punya dua roti, jadi cukup untuk dibagi satu. Yuk coba pilih lagi dengan hati dermawan!"
+        },
+        {
+          "id": "ejek_lupa",
+          "icon": "shout",
+          "label": "Menertawakan Sari karena lupa bekal",
+          "shortSpeech": "Menertawakan Sari karena lupa membawa bekal.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Yah, jangan ditertawakan dong {child}... aku kan tidak sengaja lupa bawa kotak bekalku.",
+          "empathyQuestion": "Kalau kamu jadi Sari yang lupa bekal lalu ditertawakan, bagaimana perasaanmu?",
+          "empathyExplanation": "Semua orang bisa sesekali lupa. Menertawakan teman membuat hatinya sedih, sedangkan berbagi membuatnya tersenyum. Yuk coba lagi!"
+        }
+      ]
+    },
+    {
+      "id": "jujur_dompet",
+      "title": "Jujur Saat Menemukan Dompet",
+      "location": "Jalan Desa & Pasar",
+      "locationKey": "pasar",
+      "adabPrinciple": "Jujur & Amanah",
+      "npcId": "bu_warung",
+      "parentGuide": "ayah",
+      "requiresReligion": false,
+      "situationText": "Di jalan dekat Pasar Desa, {child} melihat sebuah dompet terjatuh di tanah! Di dekat situ Bu Warung dan warga desa sering lewat. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "serahkan_dompet",
+          "icon": "wallet_return",
+          "label": "Ambil dan serahkan ke Bu Warung/orang dewasa untuk dikembalikan",
+          "shortSpeech": "Mengambil dompet dan menyerahkannya kepada Bu Warung atau orang dewasa agar kembali ke pemiliknya.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "MasyaAllah, jujur sekali kamu, {child}! Ini dompet Pak Tani yang tadi jatuh. Pasti beliau lega sekali!",
+          "empathyQuestion": "Kalau kamu jadi pemilik dompet yang hilang lalu dompetmu dikembalikan utuh, apa rasanya?",
+          "empathyExplanation": "{ayah} sangat bangga pada kejujuranmu! Mengembalikan barang yang bukan milik kita membuat pemiliknya tenang dan dipercaya semua orang."
+        },
+        {
+          "id": "simpan_sendiri",
+          "icon": "wallet_keep",
+          "label": "Masukkan ke saku untuk dipakai beli jajan",
+          "shortSpeech": "Memasukkan dompet ke saku untuk dipakai membeli jajan.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Lho, tadi ada yang mencari dompetnya sambil sedih dan bingung sekali, {child}...",
+          "empathyQuestion": "Kalau kamu jadi pemilik dompet yang uang belanjanya hilang, apa rasanya?",
+          "empathyExplanation": "Pemilik dompet pasti bingung dan sedih karena uangnya hilang. Barang temuan bukan milik kita, jadi harus dikembalikan. Yuk coba lagi!"
+        },
+        {
+          "id": "tendang_dompet",
+          "icon": "grab",
+          "label": "Biarkan saja atau tendang ke pinggir selokan",
+          "shortSpeech": "Membiarkan atau menendang dompet ke pinggir selokan.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Wah, sayang sekali kalau sampai masuk selokan, pemiliknya nanti makin sulit menemukannya.",
+          "empathyQuestion": "Kalau kamu jadi pemilik dompet itu, apakah kamu berharap ada anak baik yang menolong?",
+          "empathyExplanation": "Menolong menitipkan dompet ke orang dewasa yang dipercaya adalah perbuatan jujur dan mulia. Yuk coba pilih lagi!"
+        }
+      ]
+    },
+    {
+      "id": "buang_sampah",
+      "title": "Menjaga Kebersihan Taman",
+      "location": "Taman Desa",
+      "locationKey": "taman",
+      "adabPrinciple": "Menjaga Kebersihan Lingkungan",
+      "npcId": "sari",
+      "parentGuide": "ibu",
+      "requiresReligion": false,
+      "situationText": "Selesai minum jus buah di Taman Desa, {child} melihat bungkus minuman di tangan dan sebuah tempat sampah hijau beberapa langkah di dekat situ. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "buang_tong",
+          "icon": "trash_bin",
+          "label": "Berjalan ke tempat sampah dan membuangnya dengan rapi",
+          "shortSpeech": "Berjalan ke tempat sampah dan membuang bungkus minuman dengan rapi.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Wah, taman kita jadi tetap bersih, asri, dan wangi berkat kamu, {child}! Ayo kita jaga terus ya!",
+          "empathyQuestion": "Kalau kamu jadi Sari dan teman-teman yang ingin duduk di rumput taman, pasti lebih senang kalau bersih kan?",
+          "empathyExplanation": "Membuang sampah pada tempatnya menjaga bumi tetap sehat, bebas bau, dan nyaman dipakai bermain semua warga desa!"
+        },
+        {
+          "id": "lempar_rumput",
+          "icon": "trash_drop",
+          "label": "Jatuhkan saja di rumput supaya tidak perlu jalan",
+          "shortSpeech": "Menjatuhkan bungkus minuman di rumput taman.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Yah, rumput taman jadi kotor dan semut-semut datang, {child}. Nanti kita jadi tidak nyaman duduk di sini.",
+          "empathyQuestion": "Kalau kamu jadi Sari yang mau main di taman lalu melihat banyak sampah berserakan, apa rasanya?",
+          "empathyExplanation": "Taman yang penuh sampah jadi kurang indah dan bisa mendatangkan penyakit. Tempat sampahnya dekat kok, yuk coba lagi!"
+        },
+        {
+          "id": "sembunyi_bangku",
+          "icon": "hide_food",
+          "label": "Selipkan bungkus di bawah bangku taman",
+          "shortSpeech": "Menyelipkan bungkus minuman di bawah bangku taman.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Lho, meski di bawah bangku, sampahnya tetap tertinggal dan bikin kotor lho, {child}.",
+          "empathyQuestion": "Kalau kamu jadi petugas kebersihan desa yang harus memunguti sampah di kolong bangku, apa rasanya?",
+          "empathyExplanation": "Pasti capek ya. Membuang sampah langsung ke tempatnya hanya butuh beberapa langkah saja. Yuk coba pilih lagi!"
+        }
+      ]
+    },
+    {
+      "id": "hormati_lansia",
+      "title": "Menghormati Mbah Wiro di Pos Ronda",
+      "location": "Jalan Desa (Pos Ronda)",
+      "locationKey": "halaman",
+      "adabPrinciple": "Menghormati yang Lebih Tua & Kata \"Permisi\"",
+      "npcId": "mbah_wiro",
+      "parentGuide": "ayah",
+      "requiresReligion": false,
+      "situationText": "Mbah Wiro, kakek tetangga kita, sedang duduk beristirahat di dekat Pos Ronda sambil membawa keranjang sayur yang cukup berat. {child} lewat di depannya. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "sapa_permisi",
+          "icon": "respect_elder",
+          "label": "Membungkuk ramah, ucap \"Permisi Mbah\", dan tawarkan bantuan",
+          "shortSpeech": "Mengucap permisi dengan sopan kepada Mbah Wiro dan menawarkan bantuan.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Oalah, anak baik dan santun sekali kamu, {child}! Mbah senang sekali disapa ramah begini. Sehat selalu ya, Nak!",
+          "empathyQuestion": "Kalau kamu jadi Mbah Wiro yang sudah sepuh lalu disapa dengan hormat, rasanya pasti bahagia sekali kan?",
+          "empathyExplanation": "{ayah} bangga padamu! Mengucap permisi dan menghormati orang yang lebih tua adalah budaya luhur anak Indonesia."
+        },
+        {
+          "id": "lari_lewat",
+          "icon": "rush",
+          "label": "Berlari kencang tepat di depan Mbah tanpa menyapa",
+          "shortSpeech": "Berlari kencang lewat di depan Mbah Wiro tanpa menyapa.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Waduh, pelan-pelan Nak! Mbah jadi kaget, untung keranjang sayur Mbah tidak tersenggol.",
+          "empathyQuestion": "Kalau kamu jadi Mbah Wiro yang sedang duduk santai lalu ada yang berlari kencang di depanmu, apa rasanya?",
+          "empathyExplanation": "Orang yang lebih tua mudah kaget dan perlu dijaga keselamatannya. Berjalan pelan sambil bilang \"Permisi\" jauh lebih sopan. Yuk coba lagi!"
+        },
+        {
+          "id": "cuek_saja",
+          "icon": "hide_food",
+          "label": "Pura-pura tidak melihat Mbah Wiro",
+          "shortSpeech": "Pura-pura tidak melihat Mbah Wiro.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Mmm, Mbah padahal sudah tersenyum mau menyapa kamu lho, {child}...",
+          "empathyQuestion": "Kalau kamu jadi Mbah Wiro yang sudah tersenyum namun tidak disapa balik, bagaimana perasaanmu?",
+          "empathyExplanation": "Senyum dan sapaan sederhana \"Permisi, Mbah\" sudah cukup membuat hati kakek-nenek tetangga sangat gembira. Yuk coba lagi!"
+        }
+      ]
+    },
+    {
+      "id": "seberang_jalan",
+      "title": "Aman Menyeberang di Zebra Cross",
+      "location": "Jalan Desa (Zebra Cross)",
+      "locationKey": "taman",
+      "adabPrinciple": "Aman di Jalan & Tertib Lalu Lintas",
+      "npcId": "pak_budi",
+      "parentGuide": "ayah",
+      "requiresReligion": false,
+      "situationText": "{child} ingin menyeberang Jalan Desa menuju Taman. Di dekat situ ada garis putih Zebra Cross dan Pak Budi, petugas penyeberangan desa. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "zebra_tengok",
+          "icon": "zebra_safe",
+          "label": "Berhenti di Zebra Cross, tengok kanan-kiri, lalu menyeberang tenang",
+          "shortSpeech": "Berhenti di zebra cross, menengok kanan dan kiri, lalu menyeberang dengan tenang bersama Pak Budi.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Bagus sekali, {child}! Jalanan aman, ayo menyeberang di Zebra Cross dengan tenang. Ingat selalu tengok kanan-kiri ya!",
+          "empathyQuestion": "Kalau kamu jadi {ayah} atau Pak Budi, pasti lega sekali melihatmu menyeberang dengan aman kan?",
+          "empathyExplanation": "Menyeberang di Zebra Cross dan melihat kanan-kiri melindungi dirimu dan pengendara sepeda atau motor di jalan. Anak hebat selalu utamakan keselamatan!"
+        },
+        {
+          "id": "lari_seberang",
+          "icon": "zebra_run",
+          "label": "Langsung berlari menyeberang tanpa menengok",
+          "shortSpeech": "Langsung berlari menyeberang jalan tanpa menengok kanan dan kiri.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Tunggu dulu, {child}! Hati-hati, kalau ada sepeda lewat tiba-tiba bisa berbahaya sekali!",
+          "empathyQuestion": "Kalau kamu jadi pengendara sepeda yang kaget saat ada anak berlari mendadak, apa rasanya?",
+          "empathyExplanation": "Berlari tanpa melihat kanan-kiri sangat berbahaya. Berhenti sebentar di Zebra Cross dan tengok kanan-kiri dulu ya. Yuk coba lagi!"
+        },
+        {
+          "id": "main_tengah_jalan",
+          "icon": "grab",
+          "label": "Berhenti bermain di tengah jalan",
+          "shortSpeech": "Berhenti bermain di tengah jalan desa.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Aduh, jangan bermain di tengah jalan ya, {child}. Tempat bermain yang aman ada di Taman Desa.",
+          "empathyQuestion": "Kalau kamu jadi Pak Budi yang menjaga keselamatan anak-anak di jalan, pasti khawatir sekali ya?",
+          "empathyExplanation": "Jalan adalah tempat kendaraan lewat, bukan tempat bermain. Yuk seberang lewat Zebra Cross dengan aman!"
+        }
+      ]
+    },
+    {
+      "id": "jenguk_teman",
+      "title": "Menjenguk Made yang Sedang Kurang Sehat",
+      "location": "Kebun & Halaman Tetangga",
+      "locationKey": "kebun",
+      "adabPrinciple": "Peduli, Empati & Menjenguk Teman Sakit",
+      "npcId": "made",
+      "parentGuide": "ibu",
+      "requiresReligion": false,
+      "situationText": "Made, teman kita dari Bali, hari ini sedang kurang sehat dan duduk beristirahat di dekat kebun agar menghirup udara segar. Apa yang sebaiknya {child} lakukan saat menjenguk Made?",
+      "choices": [
+        {
+          "id": "doakan_lembut",
+          "icon": "visit_sick",
+          "label": "Sapa dengan suara lembut, doakan cepat sembuh, dan bawakan buah",
+          "shortSpeech": "Menyapa Made dengan suara lembut, mendoakan cepat sembuh, dan membawakan buah segar.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Suksma, terima kasih banyak {child}! Doa dan perhatianmu bikin aku jadi lebih semangat dan cepat pulih!",
+          "empathyQuestion": "Kalau kamu jadi Made yang sedang sakit lalu dijenguk dan didoakan teman dengan lembut, apa rasanya?",
+          "empathyExplanation": "{ibu} bangga melihat kepedulianmu! Menjenguk teman sakit dengan suara tenang dan doa tulus bisa menghibur hatinya."
+        },
+        {
+          "id": "ajak_lari",
+          "icon": "rush",
+          "label": "Memaksa Made ikut berlari-lari bermain kejar-kejaran",
+          "shortSpeech": "Memaksa Made ikut berlari bermain kejar-kejaran.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Aduh maaf {child}, badanku masih lemas dan butuh istirahat dulu hari ini...",
+          "empathyQuestion": "Kalau kamu jadi Made yang badannya sedang lemas lalu diajak berlari, apa rasanya?",
+          "empathyExplanation": "Saat sakit, tubuh butuh istirahat yang cukup agar cepat sembuh. Yuk sapa dengan lembut dan doakan Made dulu!"
+        },
+        {
+          "id": "ribut_dekat",
+          "icon": "shout",
+          "label": "Berteriak-teriak berisik di dekat Made",
+          "shortSpeech": "Berteriak berisik di dekat Made yang sedang istirahat.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Aduh, kepalaku jadi agak pusing kalau terlalu ramai, {child}...",
+          "empathyQuestion": "Kalau kamu jadi Made yang sedang pusing lalu mendengar suara teriakan keras, bagaimana rasanya?",
+          "empathyExplanation": "Teman yang sakit membutuhkan suasana tenang agar nyaman beristirahat. Yuk coba pilih cara menjenguk yang lembut!"
+        }
+      ]
+    },
+    {
+      "id": "bergantian_ayunan",
+      "title": "Bergantian Bermain Ayunan dengan Ucok",
+      "location": "Taman Desa",
+      "locationKey": "taman",
+      "adabPrinciple": "Bergantian, Sabar & Rukun Bermain",
+      "npcId": "ucok",
+      "parentGuide": "ayah",
+      "requiresReligion": false,
+      "situationText": "Di Taman Desa hanya ada satu ayunan. Ucok sedang asyik bermain ayunan, dan {child} juga ingin mencoba naik ayunan itu. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "tunggu_giliran",
+          "icon": "swing_turn",
+          "label": "Menunggu sebentar lalu bilang ramah: \"Ucok, boleh bergantian ya?\"",
+          "shortSpeech": "Menunggu giliran dengan sabar lalu mengajak Ucok bermain ayunan secara bergantian.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Horas! Boleh banget, {child}! Sebentar lagi giliranku selesai, nanti aku bantu dorong ayunanmu juga ya!",
+          "empathyQuestion": "Kalau kamu jadi Ucok lalu diajak bergantian dengan ramah, rasanya pasti makin seru main bareng kan?",
+          "empathyExplanation": "{ayah} senang sekali! Bergantian bermain membuat semua anak kebagian senang dan tidak ada yang bertengkar."
+        },
+        {
+          "id": "dorong_turun",
+          "icon": "pull",
+          "label": "Menarik Ucok supaya langsung turun dari ayunan",
+          "shortSpeech": "Menarik Ucok agar segera turun dari ayunan.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Waduh! Hampir saja aku jatuh, {child}! Jangan ditarik saat ayunan masih bergerak ya.",
+          "empathyQuestion": "Kalau kamu jadi Ucok yang sedang naik ayunan lalu tiba-tiba ditarik turun, apa rasanya?",
+          "empathyExplanation": "Menarik teman di ayunan bisa membuatnya jatuh dan terluka. Menunggu giliran dengan ramah jauh lebih aman dan menyenangkan. Yuk coba lagi!"
+        },
+        {
+          "id": "marah_teriak",
+          "icon": "shout",
+          "label": "Marah-marah dan berteriak: \"Cepat turun sekarang!\"",
+          "shortSpeech": "Marah dan berteriak menyuruh Ucok cepat turun.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Yah, kenapa marah-marah, {child}? Kalau bilang baik-baik aku kan pasti mau gantian.",
+          "empathyQuestion": "Kalau kamu jadi Ucok dan dibentak saat bermain di taman, bagaimana perasaanmu?",
+          "empathyExplanation": "Kata-kata yang lembut membuat teman senang berbagi giliran. Yuk coba bicara dengan ramah ke Ucok!"
+        }
+      ]
+    },
+    {
+      "id": "bantu_orangtua",
+      "title": "Membantu Menyiapkan Meja Makan",
+      "location": "Rumah",
+      "locationKey": "rumah",
+      "adabPrinciple": "Membantu Orang Tua & Kemandirian",
+      "npcId": "ibu",
+      "parentGuide": "ayah",
+      "requiresReligion": false,
+      "situationText": "Di dalam rumah, {ibu} terlihat sedang sibuk menyiapkan piring dan gelas di meja makan untuk keluarga. {child} sedang tidak sibuk. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "tawar_bantu",
+          "icon": "help_parent",
+          "label": "Menawarkan bantuan: \"{ibu}, boleh aku bantu taruh sendoknya?\"",
+          "shortSpeech": "Menawarkan bantuan kepada {ibu} untuk menata sendok dan gelas di meja makan.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Wah, terima kasih banyak, {child} sayang! Pekerjaan {ibu} jadi cepat selesai dan hati {ibu} senang sekali!",
+          "empathyQuestion": "Kalau kamu jadi {ibu} yang sibuk di dapur lalu dibantu oleh anak kesayangan, apa rasanya?",
+          "empathyExplanation": "{ayah} bangga sekali! Membantu orang tua sesuai kemampuanmu meringankan lelah mereka dan melatih kemandirianmu."
+        },
+        {
+          "id": "biarkan_sibuk",
+          "icon": "hide_food",
+          "label": "Duduk diam saja sambil menunggu semua siap",
+          "shortSpeech": "Duduk diam saja tanpa menawarkan bantuan.",
+          "isGood": false,
+          "npcExpression": "neutral",
+          "npcReaction": "Fiuuh, {ibu} bawa piring dan gelas satu per satu dulu ya, sedikit capek nih.",
+          "empathyQuestion": "Kalau kamu jadi {ibu} yang harus menyiapkan semuanya sendirian saat anak sedang santai, apa rasanya?",
+          "empathyExplanation": "Kalau kita ikut membantu hal ringan seperti menaruh sendok, pekerjaan rumah terasa lebih ringan dan akrab. Yuk coba lagi!"
+        },
+        {
+          "id": "berantakin_meja",
+          "icon": "rush",
+          "label": "Menaruh mainan di atas meja makan yang mau dipakai",
+          "shortSpeech": "Menaruh mainan di atas meja makan yang sedang disiapkan.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Eh, hati-hati {child}, meja makannya jadi penuh mainan dan piringnya tidak muat.",
+          "empathyQuestion": "Kalau kamu jadi {ibu} yang sudah merapikan meja lalu ditaruh mainan lagi, apa rasanya?",
+          "empathyExplanation": "Meja makan perlu tetap bersih dan rapi. Yuk bantu {ibu} menata perlengkapan makan dengan senang hati!"
+        }
+      ]
+    },
+    {
+      "id": "sopan_ibadah",
+      "title": "Sopan & Tenang di {tempat_ibadah}",
+      "location": "{tempat_ibadah}",
+      "locationKey": "ibadah",
+      "adabPrinciple": "Keimanan, Ketakwaan & Adab di Tempat Ibadah",
+      "npcId": "ayah",
+      "parentGuide": "ayah",
+      "requiresReligion": true,
+      "situationText": "{child} bersama {ayah} datang ke {tempat_ibadah}. Di dalam sudah ada warga desa yang sedang duduk tenang beribadah dan berdoa. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "rapi_tenang",
+          "icon": "worship_calm",
+          "label": "Masuk dengan rapi, pelankan suara, dan duduk tenang berdoa",
+          "shortSpeech": "Masuk dengan rapi, memelankan suara, dan duduk tenang berdoa di {tempat_ibadah}.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Hebat sekali, {child}! Suasana di {tempat_ibadah} tetap tenang dan damai. Semua orang bisa berdoa dengan khusyuk.",
+          "empathyQuestion": "Kalau kamu jadi warga desa yang sedang berdoa khusyuk lalu suasananya tenang, apa rasanya?",
+          "empathyExplanation": "Datang dengan rapi dan tenang di {tempat_ibadah} menunjukkan rasa hormat kepada Tuhan dan menghargai orang lain yang sedang beribadah."
+        },
+        {
+          "id": "lari_dalam",
+          "icon": "rush",
+          "label": "Berlari-lari kejar-kejaran di dalam {tempat_ibadah}",
+          "shortSpeech": "Berlari kejar-kejaran di dalam {tempat_ibadah}.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Sst, pelan-pelan ya {child}. Di dalam {tempat_ibadah} kita berjalan tenang supaya tidak mengganggu yang sedang berdoa.",
+          "empathyQuestion": "Kalau kamu sedang berdoa dengan sungguh-sungguh lalu ada yang berlari di sebelahmu, apa rasanya?",
+          "empathyExplanation": "Pasti jadi kurang fokus dan terganggu ya. Untuk berlari-lari, kita bisa melakukannya di Taman Desa. Yuk coba pilih lagi!"
+        },
+        {
+          "id": "bicara_keras",
+          "icon": "shout",
+          "label": "Berbicara keras-keras dan tertawa kencang",
+          "shortSpeech": "Berbicara keras dan tertawa kencang di dalam {tempat_ibadah}.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Suaranya dipelankan ya, {child}. Warga di sebelah sedang khusyuk berdoa.",
+          "empathyQuestion": "Kalau kamu jadi orang di sebelah yang butuh ketenangan saat beribadah, bagaimana rasanya?",
+          "empathyExplanation": "Menjaga suara tetap pelan di tempat ibadah adalah adab mulia. Yuk coba lagi dengan sikap yang tenang!"
+        }
+      ]
+    },
+    {
+      "id": "minta_maaf",
+      "title": "Berani Mengucap Maaf di Perpustakaan",
+      "location": "Perpustakaan Desa",
+      "locationKey": "perpustakaan",
+      "adabPrinciple": "5 Kata Ajaib: Maaf & Tanggung Jawab",
+      "npcId": "kak_pustaka",
+      "parentGuide": "ibu",
+      "requiresReligion": false,
+      "situationText": "Saat berjalan di Perpustakaan Desa, {child} tidak sengaja menyenggol tumpukan buku yang baru disusun Kak Pustaka sampai jatuh ke lantai. Apa yang sebaiknya {child} lakukan?",
+      "choices": [
+        {
+          "id": "maaf_bantu",
+          "icon": "apologize_help",
+          "label": "Ucapkan \"Maaf ya Kak\" dan ikut bantu merapikan bukunya",
+          "shortSpeech": "Mengucapkan maaf kepada Kak Pustaka dan langsung membantu merapikan buku yang jatuh.",
+          "isGood": true,
+          "npcExpression": "proud",
+          "npcReaction": "Tidak apa-apa, {child}! Terima kasih sudah jujur minta maaf dan ikut merapikan buku bersama Kakak. Kamu anak hebat!",
+          "empathyQuestion": "Kalau kamu jadi Kak Pustaka lalu temanmu langsung minta maaf dan membantu, rasanya pasti langsung lega ya?",
+          "empathyExplanation": "{ibu} bangga pada keberanianmu! Mengucap maaf saat berbuat salah dan ikut membereskan menunjukkan sikap kesatria dan bertanggung jawab."
+        },
+        {
+          "id": "kabur_diam",
+          "icon": "rush",
+          "label": "Langsung lari pergi pura-pura tidak tahu",
+          "shortSpeech": "Langsung pergi meninggalkan buku yang jatuh tanpa meminta maaf.",
+          "isGood": false,
+          "npcExpression": "sad",
+          "npcReaction": "Lho, kok langsung pergi, {child}? Kakak jadi bingung dan harus membereskan semua buku ini sendirian...",
+          "empathyQuestion": "Kalau kamu jadi Kak Pustaka yang bukunya jatuh lalu tidak ada yang minta maaf, apa rasanya?",
+          "empathyExplanation": "Tidak sengaja menyenggol itu hal biasa, tapi lari pergi membuat orang lain sedih. Berani minta maaf jauh lebih keren. Yuk coba lagi!"
+        },
+        {
+          "id": "salahkan_buku",
+          "icon": "shout",
+          "label": "Menyalahkan rak buku: \"Bukunya sendiri yang jatuh!\"",
+          "shortSpeech": "Menyalahkan tumpukan buku dan tidak mau mengaku.",
+          "isGood": false,
+          "npcExpression": "surprised",
+          "npcReaction": "Hmm, tadi kan tersenggol sedikit saat kamu lewat, {child}. Kakak tidak marah kok kalau kamu jujur.",
+          "empathyQuestion": "Kalau kamu jadi Kak Pustaka dan mendengar alasan seperti itu, bagaimana perasaanmu?",
+          "empathyExplanation": "Mengakui kesalahan dan mengucap \"Maaf\" tidak membuat kita dimarahi, justru membuat orang lain menghargai kejujuran kita. Yuk coba lagi!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#FBBF24" />
+  <circle cx="256" cy="256" r="210" fill="#FFF9EE" stroke="#4A2C1D" stroke-width="18" />
+  <!-- Sun -->
+  <circle cx="156" cy="148" r="34" fill="#F97316" stroke="#4A2C1D" stroke-width="10" />
+  <!-- Tree canopy -->
+  <circle cx="256" cy="222" r="88" fill="#22C55E" stroke="#4A2C1D" stroke-width="14" />
+  <circle cx="198" cy="242" r="54" fill="#4ADE80" stroke="#4A2C1D" stroke-width="12" />
+  <circle cx="314" cy="242" r="54" fill="#16A34A" stroke="#4A2C1D" stroke-width="12" />
+  <!-- Fruits / knowledge sparkles -->
+  <circle cx="232" cy="198" r="14" fill="#FBBF24" stroke="#4A2C1D" stroke-width="6" />
+  <circle cx="292" cy="212" r="14" fill="#F97316" stroke="#4A2C1D" stroke-width="6" />
+  <circle cx="258" cy="252" r="14" fill="#2563EB" stroke="#4A2C1D" stroke-width="6" />
+  <!-- Trunk -->
+  <path d="M236 286 L276 286 L284 378 L228 378 Z" fill="#92400E" stroke="#4A2C1D" stroke-width="14" stroke-linejoin="round" />
+  <!-- Ground hill -->
+  <path d="M108 376 Q256 336 404 376 Q356 440 256 440 Q156 440 108 376 Z" fill="#4ADE80" stroke="#4A2C1D" stroke-width="12" />
+</svg>

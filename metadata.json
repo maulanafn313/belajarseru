@@ -1,0 +1,8 @@
+{
+  "name": "Remix BelajarSeru",
+  "description": "Game petualangan desa edukatif untuk anak TK–SD Indonesia: belajar pelajaran dasar dan adab sopan santun lewat situasi nyata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
